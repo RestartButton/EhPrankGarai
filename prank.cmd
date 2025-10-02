@@ -1,0 +1,1 @@
+powershell.exe -ExecutionPolicy Bypass -File "%~dp0ChangeOrientation.ps1" && powershell.exe -ExecutionPolicy Bypass -File "%~dp0MouseConfiguration.ps1"
